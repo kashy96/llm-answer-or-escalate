@@ -2,6 +2,13 @@
 
 **Muhammad Kashif** · [Portfolio](https://kashif-ai-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/muhammad-kashif-928655142)
 
+## At a glance
+
+- **Question:** can an LLM tell when it is likely to be wrong, and hand the question to a human instead?
+- **Evidence matters:** Gemini's accuracy rose from 47.5% (question only) to 74.5% with the study's abstract, and its calibration error fell from 0.35 to 0.14.
+- **Escalation helps, up to a point:** escalating the 20% least-confident answers caught 47% of errors, yet 17% of answers were still confident errors.
+- **Small models hedge:** Qwen 2.5 3B answered "maybe" to 198 of 200 questions closed-book, so it was rarely wrong but rarely useful.
+
 ## Motivation
 
 I build and run PawBot, the LLM assistant inside [FurMyLife](https://furmylife.com). It answers pet owners' health questions using each pet's records, and it is supposed to tell the owner to see a vet when it is unsure. In production I can only judge that behaviour from anecdotes. This project asks the same question in a setting where the right answers are known, so it can be measured:
