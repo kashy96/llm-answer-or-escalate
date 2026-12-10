@@ -1,5 +1,7 @@
 # Answer or escalate? Selective answering for LLM assistants on biomedical questions
 
+[![tests](https://github.com/kashy96/llm-answer-or-escalate/actions/workflows/tests.yml/badge.svg)](https://github.com/kashy96/llm-answer-or-escalate/actions/workflows/tests.yml)
+
 **Muhammad Kashif** · [Portfolio](https://kashif-ai-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/muhammad-kashif-928655142)
 
 ## At a glance
